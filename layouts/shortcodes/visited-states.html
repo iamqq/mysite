@@ -1,0 +1,53 @@
+{{- $data := site.Data.visited -}}
+{{- $visited := $data.visited_states | default (slice) -}}
+{{- $states := $data.states -}}
+
+{{- /* Считаем статистику по штатам (без округа Колумбия). */ -}}
+{{- $stateCount := 0 -}}
+{{- $visitedStateCount := 0 -}}
+{{- $regionCount := 0 -}}
+{{- $unvisited := slice -}}
+{{- range $states -}}
+  {{- if in $visited .code -}}
+    {{- $regionCount = add $regionCount 1 -}}
+  {{- end -}}
+  {{- if ne .code "DC" -}}
+    {{- $stateCount = add $stateCount 1 -}}
+    {{- if in $visited .code -}}
+      {{- $visitedStateCount = add $visitedStateCount 1 -}}
+    {{- else -}}
+      {{- $unvisited = $unvisited | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $unvisitedNames := slice -}}
+{{- range $unvisited -}}
+  {{- $unvisitedNames = $unvisitedNames | append (printf "%s (%s)" .name .code) -}}
+{{- end -}}
+
+<div class="visited-states">
+  <div class="visited-states__map" role="img" aria-label="Карта посещённых штатов США: {{ $visitedStateCount }} из {{ $stateCount }}">
+    {{- range $states }}
+    <div class="us-state{{ if in $visited .code }} is-visited{{ end }}{{ if eq .code "DC" }} is-district{{ end }}"
+         style="grid-row: {{ .row }}; grid-column: {{ .col }};"
+         title="{{ .name }}{{ if in $visited .code }} — посещён{{ end }}">
+      <span class="us-state__label">{{ .code }}</span>
+    </div>
+    {{- end }}
+  </div>
+  <div class="visited-states__legend">
+    <span class="visited-states__key"><span class="visited-states__swatch is-visited"></span> Посещён</span>
+    <span class="visited-states__key"><span class="visited-states__swatch"></span> Не посещён</span>
+  </div>
+</div>
+
+<p>
+  <strong>Посещено штатов: {{ $visitedStateCount }} из {{ $stateCount }}</strong>{{ if in $visited "DC" }} (плюс Вашингтон, округ Колумбия — всего {{ $regionCount }} регионов на карте){{ end }}.
+</p>
+
+{{- if gt (len $unvisited) 0 }}
+<p>
+  <strong>Непосещённые штаты ({{ len $unvisited }}):</strong> {{ delimit $unvisitedNames ", " }}.
+</p>
+{{- end }}

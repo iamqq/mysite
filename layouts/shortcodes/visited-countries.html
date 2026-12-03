@@ -1,0 +1,16 @@
+{{- $countries := site.Data.visited.countries | default (slice) -}}
+
+<div class="visited-countries">
+  {{- range $countries }}
+  <div class="visited-country">
+    {{- with .flag }}
+    <span class="visited-country__flag" aria-hidden="true">{{ . }}</span>
+    {{- end }}
+    <span class="visited-country__name">{{ .name }}</span>
+  </div>
+  {{- end }}
+</div>
+
+<p>
+  <strong>Посещено стран: {{ len $countries }}</strong>.
+</p>

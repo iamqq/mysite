@@ -6,7 +6,7 @@
 
 <link rel='canonical' href='https://mysite-ci3.pages.dev/visited-places/'>
 
-<link rel="stylesheet" href="/scss/style.min.cf21290c534db72601f4be1d87a5d08e4d36771de2de31e380da48559dfd72ec.css"><meta property='og:title' content="Посещенные места">
+<link rel="stylesheet" href="/scss/style.min.d0eab6aca3024b622b92a542ed274d5d6e5aa0a6b13435980af41223e7fa17f3.css"><meta property='og:title' content="Посещенные места">
 <meta property='og:description' content="Интерактивная карта посещенных мной мест по всему миру.">
 <meta property='og:url' content='https://mysite-ci3.pages.dev/visited-places/'>
 <meta property='og:site_name' content='Sergey Ryazanov'>
@@ -234,9 +234,326 @@
     <section class="article-content">
     
     
-    <div style="max-width:980px;margin:5px auto 10px auto;font-size:14px;"><div style="position:relative;padding: 0 0 70% 0;height:0;overflow:hidden;"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%;" src="//www.fla-shop.com/visited-states/embed/?st=AL%2CAR%2CAZ%2CCA%2CCO%2CDC%2CDE%2CFL%2CGA%2CIA%2CID%2CIL%2CIN%2CKS%2CKY%2CMD%2CMN%2CMO%2CMT%2CNC%2CND%2CNE%2CNJ%2CNM%2CNV%2CNY%2COH%2COK%2COR%2CPA%2CSC%2CTN%2CTX%2CUT%2CVA%2CWA%2CWI%2CWV%2CWY&vc=1ca032&uc=90cfea&hc=40bfa6&bc=ffffff&sl=on" frameborder="0" scrolling="no"></iframe></div>Visited States Map by <a href="https://www.fla-shop.com/visited-states/">Fla-shop.com</a></div>
-<p><strong>Посещено штатов: 38 из 50</strong> (плюс Вашингтон, округ Колумбия — всего 39 регионов на карте).</p>
-<p><strong>Непосещённые штаты (12):</strong> Аляска (AK), Коннектикут (CT), Гавайи (HI), Луизиана (LA), Мэн (ME), Массачусетс (MA), Мичиган (MI), Миссисипи (MS), Нью-Гэмпшир (NH), Род-Айленд (RI), Южная Дакота (SD), Вермонт (VT).</p>
+    <h2 id="штаты-сша">Штаты США
+</h2><div class="visited-states">
+  <div class="visited-states__map" role="img" aria-label="Карта посещённых штатов США: 38 из 50">
+    <div class="us-state"
+         style="grid-row: 1; grid-column: 1;"
+         title="Alaska">
+      <span class="us-state__label">AK</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 1; grid-column: 11;"
+         title="Maine">
+      <span class="us-state__label">ME</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 2; grid-column: 6;"
+         title="Wisconsin — посещён">
+      <span class="us-state__label">WI</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 2; grid-column: 10;"
+         title="Vermont">
+      <span class="us-state__label">VT</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 2; grid-column: 11;"
+         title="New Hampshire">
+      <span class="us-state__label">NH</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 1;"
+         title="Washington — посещён">
+      <span class="us-state__label">WA</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 2;"
+         title="Idaho — посещён">
+      <span class="us-state__label">ID</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 3;"
+         title="Montana — посещён">
+      <span class="us-state__label">MT</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 4;"
+         title="North Dakota — посещён">
+      <span class="us-state__label">ND</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 5;"
+         title="Minnesota — посещён">
+      <span class="us-state__label">MN</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 6;"
+         title="Illinois — посещён">
+      <span class="us-state__label">IL</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 3; grid-column: 7;"
+         title="Michigan">
+      <span class="us-state__label">MI</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 3; grid-column: 9;"
+         title="New York — посещён">
+      <span class="us-state__label">NY</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 3; grid-column: 10;"
+         title="Massachusetts">
+      <span class="us-state__label">MA</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 3; grid-column: 11;"
+         title="Rhode Island">
+      <span class="us-state__label">RI</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 1;"
+         title="Oregon — посещён">
+      <span class="us-state__label">OR</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 2;"
+         title="Nevada — посещён">
+      <span class="us-state__label">NV</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 3;"
+         title="Wyoming — посещён">
+      <span class="us-state__label">WY</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 4; grid-column: 4;"
+         title="South Dakota">
+      <span class="us-state__label">SD</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 5;"
+         title="Iowa — посещён">
+      <span class="us-state__label">IA</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 6;"
+         title="Indiana — посещён">
+      <span class="us-state__label">IN</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 7;"
+         title="Ohio — посещён">
+      <span class="us-state__label">OH</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 8;"
+         title="Pennsylvania — посещён">
+      <span class="us-state__label">PA</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 4; grid-column: 9;"
+         title="New Jersey — посещён">
+      <span class="us-state__label">NJ</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 4; grid-column: 10;"
+         title="Connecticut">
+      <span class="us-state__label">CT</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 1;"
+         title="California — посещён">
+      <span class="us-state__label">CA</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 2;"
+         title="Utah — посещён">
+      <span class="us-state__label">UT</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 3;"
+         title="Colorado — посещён">
+      <span class="us-state__label">CO</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 4;"
+         title="Nebraska — посещён">
+      <span class="us-state__label">NE</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 5;"
+         title="Missouri — посещён">
+      <span class="us-state__label">MO</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 6;"
+         title="Kentucky — посещён">
+      <span class="us-state__label">KY</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 7;"
+         title="West Virginia — посещён">
+      <span class="us-state__label">WV</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 8;"
+         title="Virginia — посещён">
+      <span class="us-state__label">VA</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 9;"
+         title="Maryland — посещён">
+      <span class="us-state__label">MD</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 5; grid-column: 10;"
+         title="Delaware — посещён">
+      <span class="us-state__label">DE</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 2;"
+         title="Arizona — посещён">
+      <span class="us-state__label">AZ</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 3;"
+         title="New Mexico — посещён">
+      <span class="us-state__label">NM</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 4;"
+         title="Kansas — посещён">
+      <span class="us-state__label">KS</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 5;"
+         title="Arkansas — посещён">
+      <span class="us-state__label">AR</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 6;"
+         title="Tennessee — посещён">
+      <span class="us-state__label">TN</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 7;"
+         title="North Carolina — посещён">
+      <span class="us-state__label">NC</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 6; grid-column: 8;"
+         title="South Carolina — посещён">
+      <span class="us-state__label">SC</span>
+    </div>
+    <div class="us-state is-visited is-district"
+         style="grid-row: 6; grid-column: 9;"
+         title="District of Columbia — посещён">
+      <span class="us-state__label">DC</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 7; grid-column: 4;"
+         title="Oklahoma — посещён">
+      <span class="us-state__label">OK</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 7; grid-column: 5;"
+         title="Louisiana">
+      <span class="us-state__label">LA</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 7; grid-column: 6;"
+         title="Mississippi">
+      <span class="us-state__label">MS</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 7; grid-column: 7;"
+         title="Alabama — посещён">
+      <span class="us-state__label">AL</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 7; grid-column: 8;"
+         title="Georgia — посещён">
+      <span class="us-state__label">GA</span>
+    </div>
+    <div class="us-state"
+         style="grid-row: 8; grid-column: 1;"
+         title="Hawaii">
+      <span class="us-state__label">HI</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 8; grid-column: 4;"
+         title="Texas — посещён">
+      <span class="us-state__label">TX</span>
+    </div>
+    <div class="us-state is-visited"
+         style="grid-row: 8; grid-column: 9;"
+         title="Florida — посещён">
+      <span class="us-state__label">FL</span>
+    </div>
+  </div>
+  <div class="visited-states__legend">
+    <span class="visited-states__key"><span class="visited-states__swatch is-visited"></span> Посещён</span>
+    <span class="visited-states__key"><span class="visited-states__swatch"></span> Не посещён</span>
+  </div>
+</div>
+
+<p>
+  <strong>Посещено штатов: 38 из 50</strong> (плюс Вашингтон, округ Колумбия — всего 39 регионов на карте).
+</p>
+<p>
+  <strong>Непосещённые штаты (12):</strong> Alaska (AK), Maine (ME), Vermont (VT), New Hampshire (NH), Michigan (MI), Massachusetts (MA), Rhode Island (RI), South Dakota (SD), Connecticut (CT), Louisiana (LA), Mississippi (MS), Hawaii (HI).
+</p>
+
+<h2 id="посещённые-страны">Посещённые страны
+</h2><div class="visited-countries">
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇧🇾</span>
+    <span class="visited-country__name">Belarus</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇭🇷</span>
+    <span class="visited-country__name">Croatia</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇨🇾</span>
+    <span class="visited-country__name">Cyprus</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇫🇮</span>
+    <span class="visited-country__name">Finland</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇫🇷</span>
+    <span class="visited-country__name">France</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇩🇪</span>
+    <span class="visited-country__name">Germany</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇶🇦</span>
+    <span class="visited-country__name">Qatar</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇷🇺</span>
+    <span class="visited-country__name">Russia</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇪🇸</span>
+    <span class="visited-country__name">Spain</span>
+  </div>
+  <div class="visited-country">
+    <span class="visited-country__flag" aria-hidden="true">🇺🇸</span>
+    <span class="visited-country__name">United States of America</span>
+  </div>
+</div>
+
+<p>
+  <strong>Посещено стран: 10</strong>.
+</p>
+
 
 </section>
 

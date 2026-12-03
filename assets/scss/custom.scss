@@ -3,6 +3,121 @@
     display: none;
 }
 
+/* ── Visited places: local US states map ───────────────────────────── */
+.visited-states {
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.visited-states__map {
+    display: grid;
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    gap: 4px;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+@media (max-width: 520px) {
+    .visited-states__map {
+        min-width: 460px;
+    }
+}
+
+.us-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+    border: 1px solid var(--card-separator-color);
+    border-radius: 4px;
+    background: var(--card-background-selected);
+    color: var(--card-text-color-secondary);
+    font-size: clamp(7px, 1.15vw, 12px);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    user-select: none;
+    transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.us-state:hover {
+    transform: translateY(-1px) scale(1.06);
+    filter: brightness(1.08);
+    z-index: 1;
+}
+
+.us-state.is-visited {
+    background: #1ca032;
+    border-color: #168a2b;
+    color: #fff;
+}
+
+.us-state.is-district {
+    border-style: dashed;
+}
+
+.visited-states__legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 0.85rem;
+    color: var(--card-text-color-secondary);
+    font-size: 0.85rem;
+}
+
+.visited-states__key {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.visited-states__swatch {
+    width: 14px;
+    height: 14px;
+    border: 1px solid var(--card-separator-color);
+    border-radius: 3px;
+    background: var(--card-background-selected);
+}
+
+.visited-states__swatch.is-visited {
+    background: #1ca032;
+    border-color: #168a2b;
+}
+
+/* ── Visited places: countries grid ────────────────────────────────── */
+.visited-countries {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    margin: 1.5rem 0;
+}
+
+.visited-country {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border: 1px solid var(--card-separator-color);
+    border-radius: var(--card-border-radius, 10px);
+    background: var(--card-background-selected);
+    color: var(--card-text-color-main);
+    font-weight: 500;
+}
+
+.visited-country__flag {
+    font-size: 1.4em;
+    line-height: 1;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+}
+
+.visited-country__name {
+    overflow-wrap: anywhere;
+}
+
 /* Keep desktop sidebar links compact; retain mobile menu spacing. */
 @media (min-width: 768px) {
     #main-menu {
