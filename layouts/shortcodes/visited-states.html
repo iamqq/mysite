@@ -27,20 +27,32 @@
 {{- end -}}
 
 <div class="visited-states">
-  <div class="visited-states__map" role="img" aria-label="Карта посещённых штатов США: {{ $visitedStateCount }} из {{ $stateCount }}">
+  <div class="visited-states__map" role="group" aria-label="Карта посещённых штатов США: {{ $visitedStateCount }} из {{ $stateCount }}">
     {{- range $states }}
-    <div class="us-state{{ if in $visited .code }} is-visited{{ end }}{{ if eq .code "DC" }} is-district{{ end }}"
-         style="grid-row: {{ .row }}; grid-column: {{ .col }};"
-         title="{{ .name }}{{ if in $visited .code }} — посещён{{ end }}">
+    <button type="button"
+            class="us-state{{ if in $visited .code }} is-visited{{ end }}{{ if eq .code "DC" }} is-district{{ end }}"
+            style="grid-row: {{ .row }}; grid-column: {{ .col }};"
+            data-code="{{ .code }}"
+            data-name="{{ .name }}"
+            data-visited="{{ if in $visited .code }}true{{ else }}false{{ end }}"
+            aria-label="{{ .name }}{{ if in $visited .code }} — посещён{{ end }}">
       <span class="us-state__label">{{ .code }}</span>
-    </div>
+    </button>
     {{- end }}
   </div>
   <div class="visited-states__legend">
     <span class="visited-states__key"><span class="visited-states__swatch is-visited"></span> Посещён</span>
     <span class="visited-states__key"><span class="visited-states__swatch"></span> Не посещён</span>
   </div>
+
+  <div class="us-state-tooltip" id="us-state-tooltip" role="tooltip" aria-hidden="true">
+    <span class="us-state-tooltip__name"></span>
+    <span class="us-state-tooltip__code"></span>
+    <span class="us-state-tooltip__status"></span>
+  </div>
 </div>
+
+<script src="{{ "js/visited-states.js" | relURL }}" defer></script>
 
 <p>
   <strong>Посещено штатов: {{ $visitedStateCount }} из {{ $stateCount }}</strong>{{ if in $visited "DC" }} (плюс Вашингтон, округ Колумбия — всего {{ $regionCount }} регионов на карте){{ end }}.

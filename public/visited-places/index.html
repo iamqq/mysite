@@ -6,7 +6,7 @@
 
 <link rel='canonical' href='https://mysite-ci3.pages.dev/visited-places/'>
 
-<link rel="stylesheet" href="/scss/style.min.d0eab6aca3024b622b92a542ed274d5d6e5aa0a6b13435980af41223e7fa17f3.css"><meta property='og:title' content="Посещенные места">
+<link rel="stylesheet" href="/scss/style.min.75f8e04433c4f73bae8a41515cc9557f5c4d79bb3af6d89162d8e42fe9978191.css"><meta property='og:title' content="Посещенные места">
 <meta property='og:description' content="Интерактивная карта посещенных мной мест по всему миру.">
 <meta property='og:url' content='https://mysite-ci3.pages.dev/visited-places/'>
 <meta property='og:site_name' content='Sergey Ryazanov'>
@@ -236,268 +236,480 @@
     
     <h2 id="штаты-сша">Штаты США
 </h2><div class="visited-states">
-  <div class="visited-states__map" role="img" aria-label="Карта посещённых штатов США: 38 из 50">
-    <div class="us-state"
-         style="grid-row: 1; grid-column: 1;"
-         title="Alaska">
+  <div class="visited-states__map" role="group" aria-label="Карта посещённых штатов США: 38 из 50">
+    <button type="button"
+            class="us-state"
+            style="grid-row: 1; grid-column: 1;"
+            data-code="AK"
+            data-name="Alaska"
+            data-visited="false"
+            aria-label="Alaska">
       <span class="us-state__label">AK</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 1; grid-column: 11;"
-         title="Maine">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 1; grid-column: 11;"
+            data-code="ME"
+            data-name="Maine"
+            data-visited="false"
+            aria-label="Maine">
       <span class="us-state__label">ME</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 2; grid-column: 6;"
-         title="Wisconsin — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 2; grid-column: 6;"
+            data-code="WI"
+            data-name="Wisconsin"
+            data-visited="true"
+            aria-label="Wisconsin — посещён">
       <span class="us-state__label">WI</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 2; grid-column: 10;"
-         title="Vermont">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 2; grid-column: 10;"
+            data-code="VT"
+            data-name="Vermont"
+            data-visited="false"
+            aria-label="Vermont">
       <span class="us-state__label">VT</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 2; grid-column: 11;"
-         title="New Hampshire">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 2; grid-column: 11;"
+            data-code="NH"
+            data-name="New Hampshire"
+            data-visited="false"
+            aria-label="New Hampshire">
       <span class="us-state__label">NH</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 1;"
-         title="Washington — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 1;"
+            data-code="WA"
+            data-name="Washington"
+            data-visited="true"
+            aria-label="Washington — посещён">
       <span class="us-state__label">WA</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 2;"
-         title="Idaho — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 2;"
+            data-code="ID"
+            data-name="Idaho"
+            data-visited="true"
+            aria-label="Idaho — посещён">
       <span class="us-state__label">ID</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 3;"
-         title="Montana — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 3;"
+            data-code="MT"
+            data-name="Montana"
+            data-visited="true"
+            aria-label="Montana — посещён">
       <span class="us-state__label">MT</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 4;"
-         title="North Dakota — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 4;"
+            data-code="ND"
+            data-name="North Dakota"
+            data-visited="true"
+            aria-label="North Dakota — посещён">
       <span class="us-state__label">ND</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 5;"
-         title="Minnesota — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 5;"
+            data-code="MN"
+            data-name="Minnesota"
+            data-visited="true"
+            aria-label="Minnesota — посещён">
       <span class="us-state__label">MN</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 6;"
-         title="Illinois — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 6;"
+            data-code="IL"
+            data-name="Illinois"
+            data-visited="true"
+            aria-label="Illinois — посещён">
       <span class="us-state__label">IL</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 3; grid-column: 7;"
-         title="Michigan">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 3; grid-column: 7;"
+            data-code="MI"
+            data-name="Michigan"
+            data-visited="false"
+            aria-label="Michigan">
       <span class="us-state__label">MI</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 3; grid-column: 9;"
-         title="New York — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 3; grid-column: 9;"
+            data-code="NY"
+            data-name="New York"
+            data-visited="true"
+            aria-label="New York — посещён">
       <span class="us-state__label">NY</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 3; grid-column: 10;"
-         title="Massachusetts">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 3; grid-column: 10;"
+            data-code="MA"
+            data-name="Massachusetts"
+            data-visited="false"
+            aria-label="Massachusetts">
       <span class="us-state__label">MA</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 3; grid-column: 11;"
-         title="Rhode Island">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 3; grid-column: 11;"
+            data-code="RI"
+            data-name="Rhode Island"
+            data-visited="false"
+            aria-label="Rhode Island">
       <span class="us-state__label">RI</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 1;"
-         title="Oregon — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 1;"
+            data-code="OR"
+            data-name="Oregon"
+            data-visited="true"
+            aria-label="Oregon — посещён">
       <span class="us-state__label">OR</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 2;"
-         title="Nevada — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 2;"
+            data-code="NV"
+            data-name="Nevada"
+            data-visited="true"
+            aria-label="Nevada — посещён">
       <span class="us-state__label">NV</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 3;"
-         title="Wyoming — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 3;"
+            data-code="WY"
+            data-name="Wyoming"
+            data-visited="true"
+            aria-label="Wyoming — посещён">
       <span class="us-state__label">WY</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 4; grid-column: 4;"
-         title="South Dakota">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 4; grid-column: 4;"
+            data-code="SD"
+            data-name="South Dakota"
+            data-visited="false"
+            aria-label="South Dakota">
       <span class="us-state__label">SD</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 5;"
-         title="Iowa — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 5;"
+            data-code="IA"
+            data-name="Iowa"
+            data-visited="true"
+            aria-label="Iowa — посещён">
       <span class="us-state__label">IA</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 6;"
-         title="Indiana — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 6;"
+            data-code="IN"
+            data-name="Indiana"
+            data-visited="true"
+            aria-label="Indiana — посещён">
       <span class="us-state__label">IN</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 7;"
-         title="Ohio — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 7;"
+            data-code="OH"
+            data-name="Ohio"
+            data-visited="true"
+            aria-label="Ohio — посещён">
       <span class="us-state__label">OH</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 8;"
-         title="Pennsylvania — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 8;"
+            data-code="PA"
+            data-name="Pennsylvania"
+            data-visited="true"
+            aria-label="Pennsylvania — посещён">
       <span class="us-state__label">PA</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 4; grid-column: 9;"
-         title="New Jersey — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 4; grid-column: 9;"
+            data-code="NJ"
+            data-name="New Jersey"
+            data-visited="true"
+            aria-label="New Jersey — посещён">
       <span class="us-state__label">NJ</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 4; grid-column: 10;"
-         title="Connecticut">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 4; grid-column: 10;"
+            data-code="CT"
+            data-name="Connecticut"
+            data-visited="false"
+            aria-label="Connecticut">
       <span class="us-state__label">CT</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 1;"
-         title="California — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 1;"
+            data-code="CA"
+            data-name="California"
+            data-visited="true"
+            aria-label="California — посещён">
       <span class="us-state__label">CA</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 2;"
-         title="Utah — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 2;"
+            data-code="UT"
+            data-name="Utah"
+            data-visited="true"
+            aria-label="Utah — посещён">
       <span class="us-state__label">UT</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 3;"
-         title="Colorado — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 3;"
+            data-code="CO"
+            data-name="Colorado"
+            data-visited="true"
+            aria-label="Colorado — посещён">
       <span class="us-state__label">CO</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 4;"
-         title="Nebraska — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 4;"
+            data-code="NE"
+            data-name="Nebraska"
+            data-visited="true"
+            aria-label="Nebraska — посещён">
       <span class="us-state__label">NE</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 5;"
-         title="Missouri — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 5;"
+            data-code="MO"
+            data-name="Missouri"
+            data-visited="true"
+            aria-label="Missouri — посещён">
       <span class="us-state__label">MO</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 6;"
-         title="Kentucky — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 6;"
+            data-code="KY"
+            data-name="Kentucky"
+            data-visited="true"
+            aria-label="Kentucky — посещён">
       <span class="us-state__label">KY</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 7;"
-         title="West Virginia — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 7;"
+            data-code="WV"
+            data-name="West Virginia"
+            data-visited="true"
+            aria-label="West Virginia — посещён">
       <span class="us-state__label">WV</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 8;"
-         title="Virginia — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 8;"
+            data-code="VA"
+            data-name="Virginia"
+            data-visited="true"
+            aria-label="Virginia — посещён">
       <span class="us-state__label">VA</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 9;"
-         title="Maryland — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 9;"
+            data-code="MD"
+            data-name="Maryland"
+            data-visited="true"
+            aria-label="Maryland — посещён">
       <span class="us-state__label">MD</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 5; grid-column: 10;"
-         title="Delaware — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 5; grid-column: 10;"
+            data-code="DE"
+            data-name="Delaware"
+            data-visited="true"
+            aria-label="Delaware — посещён">
       <span class="us-state__label">DE</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 2;"
-         title="Arizona — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 2;"
+            data-code="AZ"
+            data-name="Arizona"
+            data-visited="true"
+            aria-label="Arizona — посещён">
       <span class="us-state__label">AZ</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 3;"
-         title="New Mexico — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 3;"
+            data-code="NM"
+            data-name="New Mexico"
+            data-visited="true"
+            aria-label="New Mexico — посещён">
       <span class="us-state__label">NM</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 4;"
-         title="Kansas — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 4;"
+            data-code="KS"
+            data-name="Kansas"
+            data-visited="true"
+            aria-label="Kansas — посещён">
       <span class="us-state__label">KS</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 5;"
-         title="Arkansas — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 5;"
+            data-code="AR"
+            data-name="Arkansas"
+            data-visited="true"
+            aria-label="Arkansas — посещён">
       <span class="us-state__label">AR</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 6;"
-         title="Tennessee — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 6;"
+            data-code="TN"
+            data-name="Tennessee"
+            data-visited="true"
+            aria-label="Tennessee — посещён">
       <span class="us-state__label">TN</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 7;"
-         title="North Carolina — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 7;"
+            data-code="NC"
+            data-name="North Carolina"
+            data-visited="true"
+            aria-label="North Carolina — посещён">
       <span class="us-state__label">NC</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 6; grid-column: 8;"
-         title="South Carolina — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 6; grid-column: 8;"
+            data-code="SC"
+            data-name="South Carolina"
+            data-visited="true"
+            aria-label="South Carolina — посещён">
       <span class="us-state__label">SC</span>
-    </div>
-    <div class="us-state is-visited is-district"
-         style="grid-row: 6; grid-column: 9;"
-         title="District of Columbia — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited is-district"
+            style="grid-row: 6; grid-column: 9;"
+            data-code="DC"
+            data-name="District of Columbia"
+            data-visited="true"
+            aria-label="District of Columbia — посещён">
       <span class="us-state__label">DC</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 7; grid-column: 4;"
-         title="Oklahoma — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 7; grid-column: 4;"
+            data-code="OK"
+            data-name="Oklahoma"
+            data-visited="true"
+            aria-label="Oklahoma — посещён">
       <span class="us-state__label">OK</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 7; grid-column: 5;"
-         title="Louisiana">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 7; grid-column: 5;"
+            data-code="LA"
+            data-name="Louisiana"
+            data-visited="false"
+            aria-label="Louisiana">
       <span class="us-state__label">LA</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 7; grid-column: 6;"
-         title="Mississippi">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 7; grid-column: 6;"
+            data-code="MS"
+            data-name="Mississippi"
+            data-visited="false"
+            aria-label="Mississippi">
       <span class="us-state__label">MS</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 7; grid-column: 7;"
-         title="Alabama — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 7; grid-column: 7;"
+            data-code="AL"
+            data-name="Alabama"
+            data-visited="true"
+            aria-label="Alabama — посещён">
       <span class="us-state__label">AL</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 7; grid-column: 8;"
-         title="Georgia — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 7; grid-column: 8;"
+            data-code="GA"
+            data-name="Georgia"
+            data-visited="true"
+            aria-label="Georgia — посещён">
       <span class="us-state__label">GA</span>
-    </div>
-    <div class="us-state"
-         style="grid-row: 8; grid-column: 1;"
-         title="Hawaii">
+    </button>
+    <button type="button"
+            class="us-state"
+            style="grid-row: 8; grid-column: 1;"
+            data-code="HI"
+            data-name="Hawaii"
+            data-visited="false"
+            aria-label="Hawaii">
       <span class="us-state__label">HI</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 8; grid-column: 4;"
-         title="Texas — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 8; grid-column: 4;"
+            data-code="TX"
+            data-name="Texas"
+            data-visited="true"
+            aria-label="Texas — посещён">
       <span class="us-state__label">TX</span>
-    </div>
-    <div class="us-state is-visited"
-         style="grid-row: 8; grid-column: 9;"
-         title="Florida — посещён">
+    </button>
+    <button type="button"
+            class="us-state is-visited"
+            style="grid-row: 8; grid-column: 9;"
+            data-code="FL"
+            data-name="Florida"
+            data-visited="true"
+            aria-label="Florida — посещён">
       <span class="us-state__label">FL</span>
-    </div>
+    </button>
   </div>
   <div class="visited-states__legend">
     <span class="visited-states__key"><span class="visited-states__swatch is-visited"></span> Посещён</span>
     <span class="visited-states__key"><span class="visited-states__swatch"></span> Не посещён</span>
   </div>
+
+  <div class="us-state-tooltip" id="us-state-tooltip" role="tooltip" aria-hidden="true">
+    <span class="us-state-tooltip__name"></span>
+    <span class="us-state-tooltip__code"></span>
+    <span class="us-state-tooltip__status"></span>
+  </div>
 </div>
+
+<script src="/js/visited-states.js" defer></script>
 
 <p>
   <strong>Посещено штатов: 38 из 50</strong> (плюс Вашингтон, округ Колумбия — всего 39 регионов на карте).
